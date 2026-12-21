@@ -72,7 +72,6 @@ h1.section-title { font-size: 30px; }
 /* Research / Projects 항목: 왼쪽 그림 + 오른쪽 글 */
 .entry { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 28px; }
 .entry-figure { flex: 0 0 260px; width: 260px; height: 156px; object-fit: contain; background: var(--soft); border-radius: 6px; }   /* 대표 그림은 5:3 (예: 1500×900) 으로 만들면 꽉 찹니다 */
-.entry--small .entry-figure { flex-basis: 150px; width: 150px; height: 90px; }
 .entry-body { flex: 1 1 320px; min-width: 0; }
 .entry-title { margin: 0 0 6px; font-size: 18px; line-height: 1.35; }
 .entry-summary { margin: 0 0 6px; font-size: 15px; color: #374151; }

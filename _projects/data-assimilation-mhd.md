@@ -5,8 +5,8 @@ layout: single-portfolio
 order: 20
 kind: "Project report"
 summary: "A two-dimensional finite-volume MHD solver with a localized ensemble Kalman filter, constrained to keep the magnetic field divergence-free, to estimate the vortex from noisy and partial observations."
-image: "research/Data-assimilation-MHD/MHD-vortex.png"
-image_alt: "Orszag–Tang MHD vortex"
+image: "research/intro_data-assim-mhd.png"
+image_alt: "Ensemble Kalman filter cycle; Orszag–Tang density at t = 0.25 and 0.5, ground truth vs. EnKF"
 links:
   - label: "Report"
     url: "/files/Data-assimilation-MHD.pdf"
@@ -15,7 +15,7 @@ links:
 redirect_from:
   - /research/data-assimilation-mhd/
 header:
-  og_image: "research/MHD_evolution.gif"
+  og_image: "research/intro_data-assim-mhd.png"
 ---
 
 ## Introduction

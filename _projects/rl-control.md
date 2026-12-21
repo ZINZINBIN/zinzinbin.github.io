@@ -1,12 +1,12 @@
 ---
 # 템플릿 설명은 _templates/project.md 를 참고하세요.
-title: "Optimal control of plasmas with reinforcement learning"
+title: "Optimal control of plasmas systems with reinforcement learning"
 layout: single-portfolio
 order: 10
 kind: "Conference poster · Draft"
 summary: "Multi-objective RL control of KSTAR plasma operation with a physics-informed (GS-PINN) simulator, and suppression of kinetic instabilities in an electrostatic plasma by RL approximating the Hamilton–Jacobi–Bellman equation."
-image: "research/data-driven-control.png"
-image_alt: "RL control of tokamak plasma operation"
+image: "research/intro_rl-control.png"
+image_alt: "RL agent (DDPG) controlling a PIC simulation; Fourier mode amplitudes and field energy with and without control"
 links:
   - label: "Poster"
     url: "/files/Poster-Plasma-Control-RL.pdf"
@@ -15,7 +15,7 @@ links:
 redirect_from:
   - /research/rl-control/
 header:
-  og_image: "research/data-driven-control.png"
+  og_image: "research/intro_rl-control.png"
 ---
 
 ## Data-Driven Modeling and Optimal Control for Plasma Systems
