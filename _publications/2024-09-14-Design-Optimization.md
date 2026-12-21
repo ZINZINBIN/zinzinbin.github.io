@@ -1,12 +1,10 @@
 ---
-title: "Design Optimization of Nuclear Fusion Reactor through Deep Reinforcement Learning"
-collection: publications
-category: manuscripts
-permalink: /publication/2024-09-Design-Optimization
-excerpt: ''
+# 템플릿 설명은 _templates/publication.md 를 참고하세요.
+title: "Design optimization of nuclear fusion reactor through deep reinforcement learning"
+authors: "J. Kim and J. Seo"
+venue: "arXiv"
+details: "arXiv:2409.08231"
 date: 2024-09-14
-venue: 'Arxiv'
-slidesurl: '../files/Reactor-Design-Optimization.pdf'
-paperurl: 'https://arxiv.org/abs/2409.08231'
-citation: 'Jinsu Kim, and Jaemin Seo. arXiv preprint arXiv:2409.08231'
+doi: "10.48550/arXiv.2409.08231"
+slides: "/files/Reactor-Design-Optimization.pdf"
 ---

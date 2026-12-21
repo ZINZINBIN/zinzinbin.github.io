@@ -1,0 +1,29 @@
+{% comment %}
+  Education & Experience 섹션.
+  - Education  : _data/education.yml
+  - Experience : _data/experience.yml (role 을 비워 두면 직함 없이 기관명만 나옵니다)
+  두 파일 모두 적힌 순서 그대로 보여줍니다 (최신을 위에).
+{% endcomment %}
+<section id="experience" class="section">
+  <h2 class="section-title">Education &amp; Experience</h2>
+  <h3 class="sub-title">Education</h3>
+  {% for e in site.data.education %}
+    <div class="row">
+      <span class="row-date">{{ e.period }}</span>
+      <div>
+        <strong>{{ e.degree }}</strong>, {{ e.institution }}
+        {% if e.details %}<br><span class="muted">{{ e.details | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+      </div>
+    </div>
+  {% endfor %}
+  <h3 class="sub-title">Experience</h3>
+  {% for e in site.data.experience %}
+    <div class="row">
+      <span class="row-date">{{ e.period }}</span>
+      <div>
+        {% if e.role %}<strong>{{ e.role }}</strong>, {{ e.organization }}{% else %}<strong>{{ e.organization }}</strong>{% endif %}
+        {% if e.details %}<br><span class="muted">{{ e.details }}</span>{% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</section>

@@ -1,75 +1,43 @@
-# Academic Pages
-**Academic Pages is a Github Pages template for academic websites.**
+# zinzinbin.github.io
 
-# Getting Started
+Jinsu Kim의 개인 학술 홈페이지입니다. [Academic Pages](https://github.com/academicpages/academicpages.github.io) 테마(Jekyll)를 바탕으로, 메인을 **한 페이지 이력서형**으로 바꾼 구조입니다.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+## 내용을 고치는 곳
 
-See more info at https://academicpages.github.io/
+| 메인 페이지 섹션 | 고칠 파일 | 새 항목 추가 방법 |
+|---|---|---|
+| 프로필 (왼쪽) | `_config.yml` 의 `author` | 값만 수정 |
+| About | `_pages/about.md` (본문 + `interests`) | 본문 수정 |
+| Research | `_research/*.md` | `_templates/research.md` 복사 |
+| Publications | `_publications/*.md` | `_templates/publication.md` 복사 |
+| Projects | `_projects/*.md` | `_templates/project.md` 복사 |
+| Teaching | `_data/teaching.yml` | 파일 맨 위 주석의 템플릿 복사 |
+| Education & Experience | `_data/education.yml`, `_data/experience.yml` | 〃 |
+| Talks | `_data/talks.yml` | 〃 |
+| Honors | `_data/honors.yml` | 〃 |
+| CV | `files/academic_cv.pdf` + `_config.yml` 의 `cv.updated` | PDF 덮어쓰기 |
+| 상단 메뉴 | `_data/navigation.yml` | 섹션 순서와 함께 맞추기 |
 
-## Running locally
+- 섹션 순서는 `_layouts/home.html` 의 include 순서로 정해집니다.
+- 섹션별 HTML은 `_includes/home/<섹션>.html`, 스타일은 `assets/css/home.css` 에 있습니다.
+- Research·Projects 항목의 본문을 비워 두면 메인 페이지의 [Details] 버튼이 자동으로 숨겨집니다.
+- Publications 의 외부 링크 필드는 `link` 입니다. `url` 은 Jekyll 예약어라 쓰면 안 됩니다.
 
-When you are initially working your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+## 주소 구조
 
-1. Clone the repository and made updates as detailed above.
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+| 주소 | 내용 |
+|---|---|
+| `/` | 메인 (한 페이지) |
+| `/research/<파일명>/` | 연구 상세 페이지 |
+| `/projects/<파일명>/` | 프로젝트 상세 페이지 |
+| `/publications/`, `/research/`, `/cv/`, `/about/` | 메인의 해당 섹션으로 자동 이동 |
+| `/research/rl-control/`, `/research/data-assimilation-mhd/` | `/projects/...` 로 자동 이동 |
 
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-Start by build the container:
+## 로컬에서 미리 보기
 
 ```bash
-docker build -t jekyll-site .
+bundle install
+bundle exec jekyll serve -l -H localhost   # http://localhost:4000
 ```
 
-Next, run the container:
-```bash
-docker run -p 4000:4000 --rm -v $(pwd):/usr/src/app jekyll-site
-```
-
-# Maintenance
-
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
-
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
-
-## Bugfixes and enhancements
-
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
-
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
-
----
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
-
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+`jekyll build` 로 만든 파일을 다른 서버로 열면 CSS 주소가 실제 사이트(`https://zinzinbin.github.io`)를 가리켜 스타일이 깨져 보일 수 있습니다. 미리 보기는 `jekyll serve` 를 쓰세요.

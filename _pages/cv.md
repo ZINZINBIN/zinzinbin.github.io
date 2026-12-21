@@ -1,10 +1,6 @@
 ---
-layout: archive
-title: "CV"
+# 예전 주소 /cv/ 로 들어온 방문자를 메인 페이지의 #cv 섹션으로 보냅니다.
 permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
+redirect_to: /#cv
+sitemap: false
 ---
-
-<iframe src="/files/academic_cv.pdf" width="100%" height="500" frameborder="no" border="0" marginwidth="0" marginheight="0"></iframe>

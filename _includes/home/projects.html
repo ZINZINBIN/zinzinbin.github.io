@@ -1,0 +1,21 @@
+{% comment %}
+  Projects 섹션. _projects/*.md 를 order 값이 작은 순서로 보여줍니다.
+  논문으로 이어지지 않은 수업·학회 발표 단계의 작업을 넣는 곳입니다.
+  새 항목은 _templates/project.md 를 복사해서 만드세요.
+{% endcomment %}
+{% assign items = site.projects | sort: "order" %}
+<section id="projects" class="section">
+  <h2 class="section-title">Projects</h2>
+  {% for item in items %}
+    <article class="entry entry--small">
+      {% if item.image %}
+        <img class="entry-figure" src="{{ item.image | prepend: '/images/' | relative_url }}" alt="{{ item.image_alt | default: item.title }}" loading="lazy">
+      {% endif %}
+      <div class="entry-body">
+        <h3 class="entry-title">{{ item.title }}{% if item.kind %} <span class="badge badge--plain">{{ item.kind }}</span>{% endif %}</h3>
+        <p class="entry-summary">{{ item.summary }}</p>
+        {% include home/links.html doc=item %}
+      </div>
+    </article>
+  {% endfor %}
+</section>

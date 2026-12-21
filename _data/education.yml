@@ -1,0 +1,27 @@
+# =============================================================================
+# Education (메인 페이지 #experience 섹션의 위쪽)
+# -----------------------------------------------------------------------------
+# 최신 학위를 맨 위에 적습니다. GPA 는 홈페이지에 쓰지 않고 CV PDF 에만 둡니다.
+# details 에는 마크다운 링크를 쓸 수 있습니다: [이름](https://...)
+#
+# 템플릿:
+# - degree: "Ph.D., Department Name"
+#   institution: "University Name"
+#   period: "Mon YYYY – Mon YYYY"                # 진행 중이면 "Mon YYYY – present"
+#   details: "Advisor, thesis, honors 등 한 줄"   # 없으면 줄째로 지워도 됩니다
+# =============================================================================
+
+- degree: "Ph.D., Mechanical and Aerospace Engineering"
+  institution: "Princeton University"
+  period: "Jul 2024 – present"
+  details: "Advisor: [Prof. Clarence W. Rowley](https://cwrowley.princeton.edu/)"
+
+- degree: "M.S., Nuclear Engineering"
+  institution: "Seoul National University"
+  period: "Mar 2022 – Feb 2024"
+  details: "Thesis: Optimizing disruption prediction based on Bayesian deep learning in KSTAR"
+
+- degree: "B.S., Nuclear Engineering; Physics and Astronomy"
+  institution: "Seoul National University"
+  period: "Mar 2015 – Feb 2019"
+  details: "Summa Cum Laude · Best Undergraduate Thesis Award"

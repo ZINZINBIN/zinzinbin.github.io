@@ -1,0 +1,9 @@
+{% comment %}
+  CV 섹션. PDF 경로와 갱신 날짜는 _config.yml 의 cv 블록에서 고칩니다.
+  새 CV는 같은 이름(files/academic_cv.pdf)으로 덮어쓰고, cv.updated 만 바꾸면 됩니다.
+{% endcomment %}
+<section id="cv" class="section">
+  <h2 class="section-title">Curriculum Vitae</h2>
+  <p>The full CV, including GPA, scholarships and memberships{% if site.cv.updated %} (updated {{ site.cv.updated }}){% endif %}.</p>
+  <p><a class="button" href="{{ site.cv.file | relative_url }}">View CV (PDF)</a></p>
+</section>

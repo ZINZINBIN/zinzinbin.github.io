@@ -1,0 +1,18 @@
+{% comment %}
+  버튼 줄: [Details] + front matter 의 links 목록.
+  사용법 : {% include home/links.html doc=item %}
+  - [Details] 는 문서 본문(상세 페이지)이 비어 있지 않을 때만 나타납니다.
+  - links 의 url 이 http(s) 로 시작하면 새 탭에서 열리고,
+    /files/... 처럼 사이트 내부 경로면 같은 탭에서 열립니다.
+{% endcomment %}
+{% assign body = include.doc.content | strip_html | strip %}
+<p class="entry-links">
+  {% if body != "" %}<a href="{{ include.doc.url | relative_url }}">[Details]</a>{% endif %}
+  {% for l in include.doc.links %}
+    {% if l.url contains "://" %}
+      <a href="{{ l.url }}" target="_blank" rel="noopener">[{{ l.label }}]</a>
+    {% else %}
+      <a href="{{ l.url | relative_url }}">[{{ l.label }}]</a>
+    {% endif %}
+  {% endfor %}
+</p>

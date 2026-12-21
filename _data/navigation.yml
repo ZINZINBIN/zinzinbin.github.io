@@ -1,18 +1,30 @@
-# The following is the order of the links in the header of the website.
+# =============================================================================
+# 상단 메뉴. 메인 페이지와 연구·프로젝트 상세 페이지가 함께 씁니다.
+# -----------------------------------------------------------------------------
+# url 의 "#..." 부분은 _layouts/home.html 의 각 섹션 id 와 같아야 합니다.
+# 섹션을 추가·삭제·이동하면 이 목록과 home.html 의 include 순서를 같이 맞춰 주세요.
 #
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
+# 템플릿:
+#  - title: "메뉴 이름"
+#    url: /#섹션id
+# =============================================================================
 
 main:
-  - title: "Publications"
-    url: /publications/
-
+  - title: "About"
+    url: /#about
   - title: "Research"
-    url: /research/
-
-  - title: "Posts"
-    url: /posts/
-    
+    url: /#research
+  - title: "Publications"
+    url: /#publications
+  - title: "Projects"
+    url: /#projects
+  - title: "Teaching"
+    url: /#teaching
+  - title: "Experience"
+    url: /#experience
+  - title: "Talks"
+    url: /#talks
+  - title: "Honors"
+    url: /#honors
   - title: "CV"
-    url: /cv/
+    url: /#cv

@@ -1,0 +1,16 @@
+# =============================================================================
+# Teaching 섹션 (메인 페이지 #teaching)
+# -----------------------------------------------------------------------------
+# 최신 학기를 맨 위에 적습니다. 적힌 순서 그대로 화면에 나옵니다.
+#
+# 템플릿 (복사해서 맨 위에 붙여 넣으세요):
+# - term: "Spring 2027"                          # 학기
+#   course: "MAE 000: Course Title"              # 과목 번호와 이름
+#   role: "Teaching Assistant"                   # 역할
+#   institution: "Princeton University"          # 기관
+# =============================================================================
+
+- term: "Fall 2026"
+  course: "MAE 305: Mathematics in Engineering I"
+  role: "Teaching Assistant"
+  institution: "Princeton University"

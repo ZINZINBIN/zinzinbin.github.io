@@ -1,12 +1,10 @@
 ---
+# 템플릿 설명은 _templates/publication.md 를 참고하세요.
 title: "Enhancing disruption prediction through Bayesian neural network in KSTAR"
-collection: publications
-category: manuscripts
-permalink: /publication/2024-05-Bayesian-Disruption
-excerpt: ''
+authors: "J. Kim, et al."
+venue: "Plasma Physics and Controlled Fusion"
+details: "66(7), 075001"
 date: 2024-05-01
-venue: 'Plasma Physics and Controlled Fusion'
-slidesurl: '../files/Bayesian-Disruption-Prediction.pdf'
-paperurl: 'https://iopscience.iop.org/article/10.1088/1361-6587/ad48b7/meta'
-citation: 'Jinsu Kim et al 2024 Plasma Phys. Control. Fusion 66 075001'
+doi: "10.1088/1361-6587/ad48b7"
+slides: "/files/Bayesian-Disruption-Prediction.pdf"
 ---

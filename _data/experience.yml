@@ -1,0 +1,21 @@
+# =============================================================================
+# Experience (메인 페이지 #experience 섹션의 아래쪽)
+# -----------------------------------------------------------------------------
+# 최신 경력을 맨 위에 적습니다.
+# role 을 비워 두면(줄째로 지우면) 직함 없이 기관명만 굵게 나옵니다.
+#
+# 템플릿:
+# - role: "Job Title"                            # 선택
+#   organization: "Organization, City"
+#   period: "Mon YYYY – Mon YYYY"
+#   details: "무엇을 했는지 한 줄"                 # 선택
+# =============================================================================
+
+- organization: "Department of Physics, Chung-Ang University"
+  period: "Mar 2024 – Jul 2024"
+  details: "Tokamak reactor design optimization with data-driven approaches"
+
+- role: "Applied Machine Learning Scientist Intern"
+  organization: "GaussLabs, Seoul"
+  period: "Dec 2022 – Mar 2023"
+  details: "Fault detection and diagnosis of wafer samples in a plasma etching process"

@@ -1,0 +1,31 @@
+{% comment %}
+  Publications 섹션. _publications/*.md 를 date 최신순으로 번호를 붙여 보여줍니다.
+  - authors 안의 내 이름(_config.yml 의 author.short_name)은 자동으로 굵게 표시됩니다.
+  - doi 가 있으면 [DOI] 버튼이, 없고 link 가 있으면 [Link] 버튼이 생깁니다.
+    (url 은 Jekyll 예약어라 쓸 수 없습니다. 반드시 link 를 쓰세요.)
+  새 항목은 _templates/publication.md 를 복사해서 만드세요.
+{% endcomment %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign me = site.author.short_name %}
+{% capture me_bold %}<strong>{{ me }}</strong>{% endcapture %}
+<section id="publications" class="section">
+  <h2 class="section-title">Publications</h2>
+  <ol class="pub-list">
+    {% for p in pubs %}
+      <li>
+        <span class="pub-authors">{% if me %}{{ p.authors | replace: me, me_bold }}{% else %}{{ p.authors }}{% endif %}</span>
+        “{{ p.title }}”
+        <span class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}, {{ p.date | date: "%Y" }}.</span>
+        <span class="entry-links">
+          {% if p.doi %}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">[DOI]</a>
+          {% elsif p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">[{{ p.link_label | default: "Link" }}]</a>{% endif %}
+          {% if p.pdf %}<a href="{{ p.pdf | relative_url }}">[PDF]</a>{% endif %}
+          {% if p.slides %}<a href="{{ p.slides | relative_url }}">[Slides]</a>{% endif %}
+        </span>
+        {% if p.bibtex %}
+          <details class="bibtex"><summary>BibTeX</summary><pre>{{ p.bibtex | strip | escape }}</pre></details>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</section>

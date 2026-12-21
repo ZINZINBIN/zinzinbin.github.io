@@ -1,10 +1,17 @@
 ---
-title: "Reactor Design Optimization"
+# 템플릿 설명은 _templates/research.md 를 참고하세요.
+title: "Fusion reactor design optimization"
 layout: single-portfolio
-excerpt: "<img src='/images/research/design-optimization.png' alt=''>"
-collection: research
-order_number: 30
-header: 
+order: 40
+summary: "A tokamak reactor design code coupled with multi-objective deep reinforcement learning, finding designs that meet operational requirements while reducing construction cost."
+image: "research/design-optimization.png"
+image_alt: "Tokamak reactor design optimization overview"
+links:
+  - label: "arXiv"
+    url: "https://doi.org/10.48550/arXiv.2409.08231"
+  - label: "Slides"
+    url: "/files/Reactor-Design-Optimization.pdf"
+header:
   og_image: "research/design-optimization.png"
 ---
 

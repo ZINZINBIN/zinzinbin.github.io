@@ -1,0 +1,17 @@
+{% comment %}
+  Talks & Presentations 섹션. _data/talks.yml 의 순서 그대로 보여줍니다 (최신을 위에).
+  link 가 있으면 제목 뒤에 [Slides]/[Poster] 같은 버튼이 붙습니다.
+{% endcomment %}
+<section id="talks" class="section">
+  <h2 class="section-title">Talks &amp; Presentations</h2>
+  {% for t in site.data.talks %}
+    <div class="row">
+      <span class="row-date">{{ t.date }}</span>
+      <div>
+        “{{ t.title }}”
+        <br><span class="muted">{{ t.event }}, {{ t.location }} · {{ t.type }}</span>
+        {% if t.link %}<a href="{{ t.link | relative_url }}">[{{ t.link_label | default: "Link" }}]</a>{% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</section>

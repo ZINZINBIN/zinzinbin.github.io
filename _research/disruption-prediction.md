@@ -1,10 +1,21 @@
 ---
-title: "Disruption Prediction"
+# 템플릿 설명은 _templates/research.md 를 참고하세요.
+title: "Data-driven modeling for disruption prediction in tokamak plasma"
 layout: single-portfolio
-excerpt: "<img src='/images/research/disruption-prediction.png' alt=''>"
-collection: research
-order_number: 10
-header: 
+order: 30
+summary: "Multimodal deep learning with EFIT, diagnostics and video (IVIS) data to predict thermal quenches in KSTAR, and Bayesian neural networks for uncertainty-aware, high-precision warnings with cause estimation."
+image: "research/disruption-prediction.png"
+image_alt: "Disruption prediction output for a KSTAR shot"
+links:
+  - label: "NF 2025"
+    url: "https://doi.org/10.1088/1741-4326/adeb9b"
+  - label: "PPCF 2024"
+    url: "https://doi.org/10.1088/1361-6587/ad48b7"
+  - label: "FED 2024"
+    url: "https://doi.org/10.1016/j.fusengdes.2024.114204"
+  - label: "M.S. thesis"
+    url: "https://s-space.snu.ac.kr/handle/10371/210147"
+header:
   og_image: "research/disruption-prediction.png"
 ---
 
