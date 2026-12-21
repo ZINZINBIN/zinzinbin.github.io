@@ -20,8 +20,8 @@ interests:
   - optimal control
 ---
 
-I am a Ph.D. student in [Mechanical and Aerospace Engineering](https://mae.princeton.edu/) at Princeton University, advised by [Prof. Clarence W. Rowley](https://cwrowley.princeton.edu/). I received my B.S. in Nuclear Engineering and in Physics and Astronomy, and my M.S. in Nuclear Engineering, from Seoul National University.
+I am a Ph.D. candidate in [Mechanical and Aerospace Engineering](https://mae.princeton.edu/) at Princeton University, advised by [Prof. Clarence W. Rowley](https://cwrowley.princeton.edu/). Prior to Princeton, I received my B.S. in Nuclear Engineering and in Physics and Astronomy, and my M.S. in Nuclear Engineering, from Seoul National University.
 
-My research bridges physics and data-driven modeling. I currently work on structure-preserving reduced-order modeling: symplectic model reduction for nonlinear Hamiltonian systems and its application to collisional and collisionless plasma kinetic simulations. Earlier, I worked on data-driven modeling for fusion plasmas, including disruption prediction in KSTAR and tokamak reactor design optimization.
+My research interests are in structure-preserving reduced-order modeling (ROM) in nonlinear dynamics. I'm currently working on symplectic model reduction for nonlinear Hamiltonian systems and structure-preserving ROM for collisionless and collisional plasma kinetic systems. Earlier, I worked on data-driven modeling for fusion plasmas, including disruption prediction, RL-based optimal control for steady-state operation, and tokamak reactor design optimization.
 
 My code is available on [GitHub](https://github.com/zinzinbin). Comments and discussions are always welcome.
