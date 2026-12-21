@@ -4,8 +4,8 @@ title: "Data-driven modeling for disruption prediction in tokamak plasma"
 layout: single-portfolio
 order: 30
 summary: "Multimodal deep learning with EFIT, diagnostics and video (IVIS) data to predict thermal quenches in KSTAR, and Bayesian neural networks for uncertainty-aware, high-precision warnings with cause estimation."
-image: "research/disruption-prediction.png"
-image_alt: "Disruption prediction output for a KSTAR shot"
+image: "research/intro_disruption_prediction.png"
+image_alt: "Camera and 0D signals feed a Bayesian neural network that raises an alarm before the thermal quench"
 links:
   - label: "NF 2025"
     url: "https://doi.org/10.1088/1741-4326/adeb9b"
@@ -16,7 +16,7 @@ links:
   - label: "M.S. thesis"
     url: "https://s-space.snu.ac.kr/handle/10371/210147"
 header:
-  og_image: "research/disruption-prediction.png"
+  og_image: "research/intro_disruption_prediction.png"
 ---
 
 ## Introduction

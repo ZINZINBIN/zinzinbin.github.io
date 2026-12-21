@@ -10,7 +10,7 @@ title: "Research topic title"
 order: 50               # 메인 페이지에서의 순서. 작을수록 위. 10 단위로 띄워 두면 끼워 넣기 쉽습니다.
 current: false          # true 면 제목 옆에 "Current" 배지가 붙습니다.
 summary: "메인 페이지에 보일 2~3문장 요약 (영어)."
-image: "research/your-image.png"   # images/ 아래 경로. GIF 대신 정지 이미지(PNG/JPG)를 권장합니다.
+image: "research/intro_your_topic.png"   # images/ 아래 경로. 이름은 intro_*.png, 크기는 5:3 (예: 1500×900) 정지 이미지 권장.
 image_alt: "그림 설명 (화면 낭독기용)"
 links:                  # 버튼 목록. 필요 없으면 links: [] 로 두세요.
   - label: "Journal 2026"                       # 저널 약칭 + 연도

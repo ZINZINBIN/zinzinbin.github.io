@@ -4,15 +4,15 @@ title: "Fusion reactor design optimization"
 layout: single-portfolio
 order: 40
 summary: "A tokamak reactor design code coupled with multi-objective deep reinforcement learning, finding designs that meet operational requirements while reducing construction cost."
-image: "research/design-optimization.png"
-image_alt: "Tokamak reactor design optimization overview"
+image: "research/intro_design_optim.png"
+image_alt: "Reinforcement-learning design loop and the reference vs. DRL-optimized tokamak cross-sections"
 links:
   - label: "arXiv"
     url: "https://doi.org/10.48550/arXiv.2409.08231"
   - label: "Slides"
     url: "/files/Reactor-Design-Optimization.pdf"
 header:
-  og_image: "research/design-optimization.png"
+  og_image: "research/intro_design_optim.png"
 ---
 
 ## Introduction

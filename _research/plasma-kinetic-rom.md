@@ -4,7 +4,7 @@ title: "Structure-preserving reduced-order models for collisional and collisionl
 order: 20
 current: true
 summary: "Balanced symplectic model reduction for the Vlasov–Poisson equation and for particle-based simulations with kinetic instabilities, in collisional and collisionless cases, with a new structure-preserving hyper-reduction based on ECSW."
-image: "research/symplectic-model-reduction/Plasma-system.png"
-image_alt: "Schematic of a kinetic plasma system"
+image: "research/intro_kinetic_rom.png"
+image_alt: "Collisionless two-stream instability in phase space at t = 10 and t = 20: full-order model vs. symplectic ROM"
 links: []
 ---
