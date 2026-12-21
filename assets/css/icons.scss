@@ -1,0 +1,9 @@
+---
+# 아이콘 전용 스타일시트 (메인 페이지용).
+# 테마에 이미 들어 있는 Font Awesome 6 (solid + brands)만 따로 컴파일합니다.
+# 폰트 파일은 assets/webfonts/ 에 있습니다.
+# 아이콘 이름 찾기: https://fontawesome.com/search?o=r&m=free
+---
+@import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/solid";
+@import "vendor/font-awesome/brands";

@@ -14,14 +14,19 @@
   --max-width: 1160px;     /* 전체 폭 */
   --sidebar: 220px;        /* 왼쪽 프로필 폭 */
   --header: 64px;          /* 상단 메뉴 높이 */
+  /* 글꼴 (불러오기는 _layouts/home.html 의 Google Fonts 링크) */
+  --font-body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 16px); }
 body {
   margin: 0; color: var(--ink); background: #fff;
-  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font: 17px/1.6 var(--font-body);   /* Source Sans 3 는 글자가 작게 보여 17px 로 둡니다 */
 }
+/* 이름과 섹션·항목 제목은 세리프 */
+h1, h2, h3, .site-title, .profile-name { font-family: var(--font-heading); }
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--accent-dark); text-decoration: underline; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -49,7 +54,11 @@ p { margin: 0 0 12px; }
 .profile-dept { margin: 0; color: var(--muted); }
 .profile-links { list-style: none; padding: 0; margin: 16px 0 0; }
 .profile-links li { margin: 6px 0; }
+.profile-links a, .profile-links .location { display: inline-flex; align-items: center; gap: 10px; }
 .profile-links .location { color: var(--muted); }
+/* 링크 앞 아이콘: 폭을 고정해 글자가 한 줄로 정렬되게 */
+.profile-links i { width: 18px; flex: 0 0 18px; text-align: center; font-size: 16px; color: var(--muted); }
+.profile-links a:hover i { color: var(--accent); }
 .main { min-width: 0; }
 
 /* ---- 섹션 공통 ---------------------------------------------------------- */
@@ -70,6 +79,7 @@ h1.section-title { font-size: 30px; }
 .entry-links { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; font-size: 14px; }
 .badge { display: inline-block; margin-left: 4px; padding: 0 8px; font-size: 12px; font-weight: 600; color: var(--accent); border: 1px solid var(--accent); border-radius: 10px; vertical-align: middle; }
 .badge--plain { color: var(--muted); border-color: #c9d0d8; font-weight: 400; }
+.badge { font-family: var(--font-body); }   /* 제목 안에 있어도 배지는 본문 글꼴 */
 
 /* Publications 목록 */
 .pub-list { margin: 0; padding-left: 22px; font-size: 15px; }
@@ -104,6 +114,7 @@ h1.section-title { font-size: 30px; }
   .profile-photo { width: 96px; height: 96px; margin: 0; }
   .profile-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 18px; }
   .profile-links li { margin: 0; }
+  .profile-links a, .profile-links .location { gap: 6px; }
   .row { grid-template-columns: 1fr; }
   .entry-figure, .entry--small .entry-figure { flex-basis: 100%; width: 100%; height: 160px; }
 }
