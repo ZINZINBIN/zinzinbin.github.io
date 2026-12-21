@@ -1,0 +1,58 @@
+# =============================================================================
+# Talks & Presentations (메인 페이지 #talks)
+# -----------------------------------------------------------------------------
+# 최신 발표를 맨 위에 적습니다.
+#
+# 템플릿:
+# - date: "YYYY"                                 # 또는 "Nov 2026"
+#   title: "Presentation title"
+#   event: "Conference or meeting name"
+#   location: "City, Country"
+#   type: "Oral"                                 # Oral / Poster / Invited 등
+#   link: "/files/your-slides.pdf"               # 선택: 슬라이드·포스터 PDF
+#   link_label: "Poster"                         # 선택: 버튼 글자 (기본 "Link")
+# =============================================================================
+
+- date: "2026"
+  title: "Balanced symplectic model reduction for particle-based plasma simulations"
+  event: "68th Annual Meeting of the APS Division of Plasma Physics"
+  location: "Chicago, USA"
+  type: "Poster"
+
+- date: "2023"
+  title: "Bayesian neural network application for disruption prediction using EFIT and diagnostic data in KSTAR"
+  event: "Korean Physical Society Fall Meeting"
+  location: "Changwon, Korea"
+  type: "Poster"
+
+- date: "2023"
+  title: "Tokamak plasma operation control using multi-objective reinforcement learning in KSTAR"
+  event: "2nd International Fusion and Plasma Conference (iFPC 2023)"
+  location: "Busan, Korea"
+  type: "Poster"
+  link: "/files/Poster-Plasma-Control-RL.pdf"
+  link_label: "Poster"
+
+- date: "2023"
+  title: "ML application in KSTAR: Disruption prediction and autonomous tokamak plasma control"
+  event: "NSTX meeting, Princeton Plasma Physics Laboratory"
+  location: "Princeton, USA"
+  type: "Oral"
+
+- date: "2022"
+  title: "Disruption prediction and its analysis using multimodal data in KSTAR via deep learning"
+  event: "Korean Physical Society Fall Meeting"
+  location: "Busan, Korea"
+  type: "Poster"
+
+- date: "2022"
+  title: "Disruption prediction based on video data in KSTAR via deep learning"
+  event: "1st International Fusion and Plasma Conference (iFPC 2022)"
+  location: "Jeju, Korea"
+  type: "Poster"
+
+- date: "2018"
+  title: "Effect of RMP on electron heat transport using Time-to-peak method in KSTAR"
+  event: "Korean Physical Society Fall Meeting"
+  location: "Changwon, Korea"
+  type: "Poster"

@@ -1,12 +1,10 @@
 ---
+# 템플릿 설명은 _templates/publication.md 를 참고하세요.
 title: "Disruption prediction and analysis through multimodal deep learning in KSTAR"
-collection: publications
-category: manuscripts
-permalink: /publication/2024-03-Disruption-Prediction
-excerpt: ''
+authors: "J. Kim, et al."
+venue: "Fusion Engineering and Design"
+details: "200, 114204"
 date: 2024-03-01
-venue: 'Fusion Engineering and Design'
-slidesurl: '../files/Disruption-Prediction-Multimodal.pdf'
-paperurl: 'https://www.sciencedirect.com/science/article/pii/S0920379624000577'
-citation: 'Jinsu Kim et al 2024 Fusion Eng. Design 200 114204'
+doi: "10.1016/j.fusengdes.2024.114204"
+slides: "/files/Disruption-Prediction-Multimodal.pdf"
 ---

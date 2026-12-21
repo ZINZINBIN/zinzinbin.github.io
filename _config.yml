@@ -16,6 +16,13 @@ url                      : https://zinzinbin.github.io # the base hostname & pro
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "zinzinbin/zinzinbin.github.io"
 
+# CV - 메인 페이지 CV 섹션과 프로필의 "CV (PDF)" 링크
+#      새 CV는 files/academic_cv.pdf 에 덮어쓰고 updated 만 바꾸세요.
+cv:
+  file             : "/files/academic_cv.pdf"
+  updated          : "Dec 2026"
+
+
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
@@ -23,18 +30,21 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Jinsu Kim"
+  short_name       : "J. Kim"   # Publications 저자 목록에서 굵게 표시할 내 이름
+  position         : "Ph.D. Student"
+  department       : "Mechanical and Aerospace Engineering"
   pronouns         : # "he/his"  
   bio              : "Data-driven modeling for plasma and nonlinear dynamics"
-  location         : "New Jersey, Princeton"
+  location         : "Princeton, New Jersey"
   employer         : "Princeton University"
   uri              : # URL
   email            : "jk9075@princeton.edu" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.co.kr/citations?user=bdGTQSkAAAAJ&hl=ko"
+  googlescholar    : "https://scholar.google.co.kr/citations?user=bdGTQSkAAAAJ&hl=en"
   impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0009-0000-2610-4551"
+  orcid            : "https://orcid.org/0009-0000-2610-4551"
   semantic         : # URL
   pubmed           : # URL
   researchgate     : # URL
@@ -49,17 +59,17 @@ author:
 
   # Social media
   bluesky          : # Replace this with you Bluesky username
-  facebook         : "asdwlstn"
+  facebook         : # "asdwlstn"
   flickr           : # Username
   foursquare       : # Username
   goodreads        : # Username
   google_plus      : # Username
   keybase          : # Username
-  instagram        : "zinzinbin_jskim"
+  instagram        : # "zinzinbin_jskim"
   lastfm           : # Username
   linkedin         : "zinzinbin"
   mastodon         : # URL
-  medium           : "https://medium.com/@zinzinbin"
+  medium           : # "https://medium.com/@zinzinbin"
   pinterest        : # Username
   soundcloud       : # Username
   steam            : # Username
@@ -182,6 +192,10 @@ exclude:
   - README
   - tmp
   - vendor
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
 keep_files:
   - .git
   - .svn
@@ -209,23 +223,19 @@ kramdown:
   enable_coderay: false
 
 
-# These settings control the types of collections used by the template
+# Collections - 메인 페이지 섹션 중 "파일 하나 = 항목 하나"인 것들
+#   research     : 메인 #research + 상세 페이지 /research/<파일명>/
+#   projects     : 메인 #projects + 상세 페이지 /projects/<파일명>/
+#   publications : 메인 #publications 목록만 (개별 페이지는 만들지 않음)
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
   research:
     output: true
     permalink: /:collection/:path/
+  projects:
+    output: true
+    permalink: /:collection/:path/
+  publications:
+    output: false
 
 # These settings control how pages and collections are included in the site
 defaults:
@@ -247,50 +257,22 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
-  # _research
+  # _research (상세 페이지)
   - scope:
       path: ""
       type: research
     values:
-      layout: single
+      layout: single-portfolio
       author_profile: true
       share: true
-      comment: true
+  # _projects (상세 페이지)
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: single-portfolio
+      author_profile: true
+      share: true
 
 # Sass/SCSS
 sass:
@@ -312,6 +294,7 @@ plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jemoji
+  - jekyll-redirect-from
 
 # Mimic GitHub Pages with --safe
 whitelist:
@@ -320,6 +303,7 @@ whitelist:
   - jekyll-paginate
   - jekyll-sitemap
   - jemoji
+  - jekyll-redirect-from
 
 
 # Archives

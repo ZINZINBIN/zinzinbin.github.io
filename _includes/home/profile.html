@@ -1,0 +1,23 @@
+{% comment %}
+  왼쪽 프로필. 값은 모두 _config.yml 의 author 블록에서 가져옵니다.
+  (avatar, name, position, department, employer, location, email, googlescholar, github, linkedin, orcid)
+  값이 비어 있는 링크는 자동으로 숨겨집니다.
+{% endcomment %}
+{% assign a = site.author %}
+<aside class="profile" aria-label="Profile">
+  <img class="profile-photo" src="{{ a.avatar | prepend: '/images/' | relative_url }}" alt="{{ a.name }}" width="160" height="160">
+  <div class="profile-intro">
+    <p class="profile-name">{{ a.name }}</p>
+    {% if a.position %}<p class="profile-role">{{ a.position }}</p>{% endif %}
+    <p class="profile-dept">{% if a.department %}{{ a.department }}<br>{% endif %}{{ a.employer }}</p>
+  </div>
+  <ul class="profile-links">
+    {% if a.location %}<li class="location">{{ a.location }}</li>{% endif %}
+    {% if a.email %}<li><a href="mailto:{{ a.email }}">Email</a></li>{% endif %}
+    {% if a.googlescholar %}<li><a href="{{ a.googlescholar }}">Google Scholar</a></li>{% endif %}
+    {% if a.github %}<li><a href="https://github.com/{{ a.github }}">GitHub</a></li>{% endif %}
+    {% if a.linkedin %}<li><a href="https://www.linkedin.com/in/{{ a.linkedin }}">LinkedIn</a></li>{% endif %}
+    {% if a.orcid %}<li><a href="{{ a.orcid }}">ORCID</a></li>{% endif %}
+    {% if site.cv.file %}<li><a href="{{ site.cv.file | relative_url }}">CV (PDF)</a></li>{% endif %}
+  </ul>
+</aside>

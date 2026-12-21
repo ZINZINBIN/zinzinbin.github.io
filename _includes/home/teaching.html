@@ -1,0 +1,12 @@
+{% comment %}
+  Teaching 섹션. _data/teaching.yml 의 순서 그대로 보여줍니다 (최신을 위에).
+{% endcomment %}
+<section id="teaching" class="section">
+  <h2 class="section-title">Teaching</h2>
+  {% for t in site.data.teaching %}
+    <div class="row">
+      <span class="row-date">{{ t.term }}</span>
+      <div><strong>{{ t.course }}</strong><br><span class="muted">{{ t.role }}, {{ t.institution }}</span></div>
+    </div>
+  {% endfor %}
+</section>

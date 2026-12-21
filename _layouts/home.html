@@ -1,0 +1,70 @@
+---
+# =============================================================================
+# _layouts/home.html — 한 페이지 이력서형 메인 페이지 레이아웃
+# -----------------------------------------------------------------------------
+# 사용처 : _pages/about.md (permalink: /)
+# 구조   : 상단 메뉴(masthead) + 왼쪽 프로필(sidebar) + 오른쪽 섹션들
+#
+# 섹션 순서를 바꾸려면 아래 include 줄의 순서만 바꾸면 됩니다.
+# 메뉴 순서는 _data/navigation.yml 에서 따로 바꿉니다 (둘을 같이 맞춰 주세요).
+#
+#   섹션            | 내용을 고치는 곳
+#   ----------------|-----------------------------------------------
+#   About           | _pages/about.md 본문 + front matter의 interests
+#   Research        | _research/*.md
+#   Publications    | _publications/*.md
+#   Projects        | _projects/*.md
+#   Teaching        | _data/teaching.yml
+#   Experience      | _data/education.yml, _data/experience.yml
+#   Talks           | _data/talks.yml
+#   Honors          | _data/honors.yml
+#   CV              | _config.yml 의 cv 블록 + files/academic_cv.pdf
+# =============================================================================
+---
+{% include base_path %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  {% include head/custom.html %}
+  <link rel="stylesheet" href="{{ base_path }}/assets/css/home.css">
+  <script>document.documentElement.classList.add('js');</script>
+  {% include head/tracker.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include home/masthead.html %}
+
+  <div class="layout">
+    {% include home/profile.html %}
+
+    <main id="main" class="main">
+      <section id="about" class="section">
+        <h1 class="section-title">About</h1>
+        <div class="about-text">{{ content }}</div>
+        {% if page.interests %}
+          <p class="interests"><strong>Interests:</strong> {{ page.interests | join: " · " }}</p>
+        {% endif %}
+      </section>
+
+      {% include home/research.html %}
+      {% include home/publications.html %}
+      {% include home/projects.html %}
+      {% include home/teaching.html %}
+      {% include home/experience.html %}
+      {% include home/talks.html %}
+      {% include home/honors.html %}
+      {% include home/cv.html %}
+
+      <footer class="site-footer">
+        <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }} · Last updated {{ site.time | date: '%b %Y' }}</span>
+        <a href="#about">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="{{ base_path }}/assets/js/home.js"></script>
+</body>
+</html>

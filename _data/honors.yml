@@ -1,0 +1,35 @@
+# =============================================================================
+# Honors & Awards (메인 페이지 #honors)
+# -----------------------------------------------------------------------------
+# 최신 수상을 맨 위에 적습니다. 홈페이지에는 주요 수상만 두고,
+# 전체 목록(장학금·멤버십 포함)은 CV PDF 에 둡니다.
+#
+# 템플릿:
+# - date: "YYYY"
+#   award: "Award name"
+#   organization: "Who gave it / where"          # 선택
+# =============================================================================
+
+- date: "2023"
+  award: "Best Poster Presentation"
+  organization: "International Fusion and Plasma Conference (iFPC 2023)"
+
+- date: "2022"
+  award: "Best Poster Presentation"
+  organization: "Korean Physical Society Fall Meeting"
+
+- date: "2022"
+  award: "Outstanding Teaching Assistant"
+  organization: "College of Engineering, Seoul National University"
+
+- date: "2022"
+  award: "Youlchon AI Research Fellowship"
+  organization: "AI Institute, Seoul National University"
+
+- date: "2019"
+  award: "Summa Cum Laude (top of the department)"
+  organization: "Department of Nuclear Engineering, Seoul National University"
+
+- date: "2019"
+  award: "Best Undergraduate Thesis Award"
+  organization: "Department of Nuclear Engineering, Seoul National University"
