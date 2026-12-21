@@ -12,11 +12,9 @@ redirect_from:
   - /about/
   - /about.html
 interests:
-  - reduced-order modeling
-  - geometrical mechanics
-  - scientific machine learning
-  - dynamical systems
   - plasma physics
+  - model order reduction
+  - dynamical systems
   - optimal control
 ---
 
